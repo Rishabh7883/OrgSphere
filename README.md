@@ -1,4 +1,4 @@
-# TenantFlow — Multi-Tenant SaaS Application
+# OrgSphere — Multi-Tenant SaaS Application
 
 A full-stack multi-tenant user management system built with Spring Boot Microservices and React.js. The platform allows multiple organisations (tenants) to onboard and manage their users independently, with complete data isolation between tenants.
 
